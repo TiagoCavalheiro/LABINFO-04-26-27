@@ -1,0 +1,10 @@
+    1  pwd
+    2  ls
+    3  ls -la
+    4  mkdir js css
+    5  cd js
+    6  echo "//ficheiro de script" > script.js
+    7  touch ../css/style.css
+    8  cd ..
+    9  pwd
+   10  history > cmdsTarefa2.txt
